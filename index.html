@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy Sister’s Day Preksha Didi 💖</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #ffd6e8, #e0c3fc);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Quicksand', sans-serif;
+        }
+
+        .card {
+            background: #fffafc;
+            padding: 50px 40px;
+            max-width: 750px;
+            text-align: center;
+            border-radius: 30px;
+            box-shadow: 0 20px 40px rgba(255, 105, 180, 0.25);
+            position: relative;
+        }
+
+        .sparkle {
+            position: absolute;
+            font-size: 1.2em;
+            opacity: 0.8;
+        }
+
+        .sparkle.one { top: 20px; left: 30px; }
+        .sparkle.two { top: 40px; right: 40px; }
+        .sparkle.three { bottom: 30px; left: 50px; }
+        .sparkle.four { bottom: 20px; right: 60px; }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3em;
+            color: #ff5fa2;
+        }
+
+        h2 {
+            color: #c77dff;
+            font-weight: 600;
+            margin-bottom: 25px;
+        }
+
+        p {
+            font-size: 1.15em;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        .heart {
+            font-size: 3.5em;
+            margin: 25px 0;
+            animation: float 2s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0); }
+        }
+
+        .footer {
+            margin-top: 35px;
+            font-style: italic;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 🎶 Background Music -->
+    <audio id="bg-music" loop>
+        <source src="soft-music.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="card">
+        <div class="sparkle one">✨</div>
+        <div class="sparkle two">💫</div>
+        <div class="sparkle three">✨</div>
+        <div class="sparkle four">💖</div>
+
+        <h1>Happy Sister’s Day</h1>
+        <h2>Preksha didi 💕</h2>
+
+        <div class="heart">💗</div>
+
+        <p>
+            Dear Preksha didi,  
+            thank you for always being my protector, my guide,
+            and my forever safe place 🤍
+        </p>
+
+        <p>
+            You may be <strong>overprotective and a little dramatic</strong> 😌,
+            but that’s exactly what makes you *you* —
+            loving fiercely and caring deeply in your own special way.
+        </p>
+
+        <p>
+            I’m so lucky to have a sister who worries, scolds,
+            loves, and supports me all at the same time 💞
+        </p>
+
+        <div class="footer">
+            With all my love, always 💖
+        </div>
+    </div>
+
+    <!-- 🌸 Soft Fade-In Script -->
+    <script>
+        const music = document.getElementById("bg-music");
+        music.volume = 0;
+        music.play();
+
+        let volume = 0;
+        const fadeIn = setInterval(() => {
+            if (volume < 0.5) {   // max volume (soft)
+                volume += 0.01;
+                music.volume = volume;
+            } else {
+                clearInterval(fadeIn);
+            }
+        }, 100);
+    </script>
+
+</body>
+</html>
